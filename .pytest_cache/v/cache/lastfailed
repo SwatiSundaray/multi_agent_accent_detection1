@@ -1,0 +1,7 @@
+{
+  "tests/unit/test_gemini_speech_recognition_tool.py::test_invalid_json_response_is_retryable": true,
+  "tests/unit/test_gemini_speech_recognition_tool.py::test_empty_transcript_response_is_retryable": true,
+  "tests/unit/test_gemini_speech_recognition_tool.py::test_markdown_json_response_is_accepted": true,
+  "tests/unit/test_gemini_speech_recognition_tool.py::test_language_names_are_normalized": true,
+  "tests/unit/test_gemini_speech_recognition_tool.py::test_code_switching_is_preserved": true
+}

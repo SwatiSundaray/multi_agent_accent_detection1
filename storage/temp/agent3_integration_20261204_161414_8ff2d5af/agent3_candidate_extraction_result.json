@@ -1,0 +1,20 @@
+{
+  "status": "retryable_failure",
+  "provider": "gemini",
+  "model_name": "gemini-2.5-flash",
+  "candidates": [],
+  "detected_content_context": "unknown",
+  "context_explanation": null,
+  "warnings": [],
+  "error": {
+    "component": "gemini_linguistic_candidate_tool",
+    "error_code": "LINGUISTIC_API_FAILED",
+    "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "user_message": "Gemini linguistic analysis failed temporarily and can be retried.",
+    "retryable": true,
+    "details": {
+      "exception_type": "ServerError",
+      "status_code": 503
+    }
+  }
+}

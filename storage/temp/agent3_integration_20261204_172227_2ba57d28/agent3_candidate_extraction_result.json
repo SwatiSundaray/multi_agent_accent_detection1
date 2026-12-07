@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "provider": "gemini",
+  "model_name": "gemini-2.5-flash",
+  "candidates": [
+    {
+      "candidate_id": "candidate_1",
+      "evidence_type": "grammar",
+      "observation": "Omission of indefinite article before a predicate nominal noun phrase ('fish out of water').",
+      "transcript_text": "I was fish out of water.",
+      "segment_id": "segment_24",
+      "suggested_varieties": [],
+      "explanation": "The speaker says 'I was fish out of water' without the expected indefinite article 'a', which may be a characteristic structural omission or a speech slip.",
+      "is_quoted_or_scripted": true,
+      "possible_transcription_error": true,
+      "is_generic_expression": false
+    },
+    {
+      "candidate_id": "candidate_2",
+      "evidence_type": "grammar",
+      "observation": "Omission of auxiliary verb or copula in relative clause ('professionals that doing').",
+      "transcript_text": "professionals that doing",
+      "segment_id": "segment_42",
+      "suggested_varieties": [],
+      "explanation": "The phrase lacks the auxiliary verb 'are' ('professionals that are doing'), which may indicate a transcription gap or reduced spoken grammar.",
+      "is_quoted_or_scripted": true,
+      "possible_transcription_error": true,
+      "is_generic_expression": false
+    }
+  ],
+  "detected_content_context": "scripted_dialogue",
+  "context_explanation": "The speaker is presenting a prepared speech or presentation about career advice and interviewing.",
+  "warnings": [],
+  "error": null
+}

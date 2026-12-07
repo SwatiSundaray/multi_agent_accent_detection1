@@ -1,0 +1,25 @@
+{
+  "status": "retryable_failure",
+  "request_id": "agent3_integration_f87f992a6ca1492d94d8cb06b343992c",
+  "candidate_diagnostics": [],
+  "evidence": [],
+  "overall_quality": 0.0,
+  "content_context": "unknown",
+  "analyzed_segment_ids": [],
+  "candidate_count": 0,
+  "verified_candidate_count": 0,
+  "rejected_candidate_count": 0,
+  "warnings": [],
+  "limitations": [],
+  "error": {
+    "component": "gemini_linguistic_candidate_tool",
+    "error_code": "LINGUISTIC_API_FAILED",
+    "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "user_message": "Gemini linguistic analysis failed temporarily and can be retried.",
+    "retryable": true,
+    "details": {
+      "exception_type": "ServerError",
+      "status_code": 503
+    }
+  }
+}

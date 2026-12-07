@@ -1,0 +1,153 @@
+{
+  "status": "success",
+  "model_name": "en_core_web_sm",
+  "candidates": [
+    {
+      "candidate": {
+        "candidate_id": "candidate_1",
+        "evidence_type": "vocabulary",
+        "observation": "Use of the idiom 'tanked it' to mean performed very poorly.",
+        "transcript_text": "Maybe you completely nailed it or tanked it.",
+        "segment_id": "segment_5",
+        "suggested_varieties": [],
+        "explanation": "Colloquial phrasal verb or verb usage common in informal professional or interview contexts.",
+        "is_quoted_or_scripted": true,
+        "possible_transcription_error": false,
+        "is_generic_expression": true
+      },
+      "verified": true,
+      "structure_confirmed": true,
+      "occurrences": [
+        {
+          "segment_id": "segment_5",
+          "matched_text": "Maybe you completely nailed it or tanked it.",
+          "normalized_text": "maybe you completely nailed it or tanked it",
+          "sentence_text": "Maybe you completely nailed it or tanked it.",
+          "start_seconds": 47.8,
+          "end_seconds": 52.3,
+          "token_start_index": 7,
+          "token_end_index": 16,
+          "lemmas": [
+            "maybe",
+            "you",
+            "completely",
+            "nail",
+            "it",
+            "or",
+            "tank",
+            "it",
+            "."
+          ],
+          "pos_tags": [
+            "ADV",
+            "PRON",
+            "ADV",
+            "VERB",
+            "PRON",
+            "CCONJ",
+            "VERB",
+            "PRON",
+            "PUNCT"
+          ],
+          "dependency_labels": [
+            "advmod",
+            "nsubj",
+            "advmod",
+            "ROOT",
+            "dobj",
+            "cc",
+            "conj",
+            "dobj",
+            "punct"
+          ]
+        }
+      ],
+      "independent_occurrence_count": 1,
+      "duplicate_or_replayed_occurrences": 0,
+      "verification_warnings": [],
+      "rejection_reason": null
+    },
+    {
+      "candidate": {
+        "candidate_id": "candidate_2",
+        "evidence_type": "vocabulary",
+        "observation": "Use of the noun 'non-negotiables' as a substantive adjective referring to essential criteria.",
+        "transcript_text": "These three strategies are knowing your non-negotiables, identifying your strengths, and being able to find alignment through",
+        "segment_id": "segment_19",
+        "suggested_varieties": [],
+        "explanation": "Professional development terminology used widely in career coaching.",
+        "is_quoted_or_scripted": true,
+        "possible_transcription_error": false,
+        "is_generic_expression": true
+      },
+      "verified": false,
+      "structure_confirmed": false,
+      "occurrences": [],
+      "independent_occurrence_count": 0,
+      "duplicate_or_replayed_occurrences": 0,
+      "verification_warnings": [],
+      "rejection_reason": "The exact candidate quotation could not be confirmed in its referenced segment."
+    },
+    {
+      "candidate": {
+        "candidate_id": "candidate_3",
+        "evidence_type": "grammar",
+        "observation": "Omission of indefinite article before noun phrase complement ('fish out of water').",
+        "transcript_text": "I was fish out of water.",
+        "segment_id": "segment_24",
+        "suggested_varieties": [],
+        "explanation": "Potential omission of the article 'a' before the idiomatic phrase 'fish out of water', which may be a spoken reduction or transcription artifact.",
+        "is_quoted_or_scripted": true,
+        "possible_transcription_error": true,
+        "is_generic_expression": false
+      },
+      "verified": true,
+      "structure_confirmed": true,
+      "occurrences": [
+        {
+          "segment_id": "segment_24",
+          "matched_text": "I was fish out of water.",
+          "normalized_text": "i was fish out of water",
+          "sentence_text": "I was fish out of water.",
+          "start_seconds": 265.6,
+          "end_seconds": 267.0,
+          "token_start_index": 0,
+          "token_end_index": 7,
+          "lemmas": [
+            "i",
+            "be",
+            "fish",
+            "out",
+            "of",
+            "water",
+            "."
+          ],
+          "pos_tags": [
+            "PRON",
+            "AUX",
+            "NOUN",
+            "ADP",
+            "ADP",
+            "NOUN",
+            "PUNCT"
+          ],
+          "dependency_labels": [
+            "nsubjpass",
+            "auxpass",
+            "ROOT",
+            "prep",
+            "prep",
+            "pobj",
+            "punct"
+          ]
+        }
+      ],
+      "independent_occurrence_count": 1,
+      "duplicate_or_replayed_occurrences": 0,
+      "verification_warnings": [],
+      "rejection_reason": null
+    }
+  ],
+  "warnings": [],
+  "error": null
+}

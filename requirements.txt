@@ -1,0 +1,14 @@
+# # Validation and configuration
+# pydantic>=2.7,<3.0
+# pydantic-settings>=2.2,<3.0
+
+# # LangGraph orchestration
+# langgraph>=0.2,<2.0
+
+# # HTTP requests and streamed direct-MP4 downloads
+# httpx>=0.27,<1.0
+
+# # YouTube, Loom, and supported media extraction
+# yt-dlp>=2024.8.6
+# Testing
+pytest>=8.0,<10.0

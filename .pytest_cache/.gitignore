@@ -1,0 +1,6 @@
+# Created by pytest automatically.
+*.env
+*pytest.ini
+*gemini_response.txt
+*agent4_dependency_check.json
+*tests

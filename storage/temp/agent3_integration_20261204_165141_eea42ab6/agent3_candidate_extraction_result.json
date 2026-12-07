@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "provider": "gemini",
+  "model_name": "gemini-2.5-flash",
+  "candidates": [
+    {
+      "candidate_id": "candidate_1",
+      "evidence_type": "vocabulary",
+      "observation": "Use of the idiom 'tanked it' to mean performed very poorly.",
+      "transcript_text": "Maybe you completely nailed it or tanked it.",
+      "segment_id": "segment_5",
+      "suggested_varieties": [],
+      "explanation": "Colloquial phrasal verb or verb usage common in informal professional or interview contexts.",
+      "is_quoted_or_scripted": true,
+      "possible_transcription_error": false,
+      "is_generic_expression": true
+    },
+    {
+      "candidate_id": "candidate_2",
+      "evidence_type": "vocabulary",
+      "observation": "Use of the noun 'non-negotiables' as a substantive adjective referring to essential criteria.",
+      "transcript_text": "These three strategies are knowing your non-negotiables, identifying your strengths, and being able to find alignment through",
+      "segment_id": "segment_19",
+      "suggested_varieties": [],
+      "explanation": "Professional development terminology used widely in career coaching.",
+      "is_quoted_or_scripted": true,
+      "possible_transcription_error": false,
+      "is_generic_expression": true
+    },
+    {
+      "candidate_id": "candidate_3",
+      "evidence_type": "grammar",
+      "observation": "Omission of indefinite article before noun phrase complement ('fish out of water').",
+      "transcript_text": "I was fish out of water.",
+      "segment_id": "segment_24",
+      "suggested_varieties": [],
+      "explanation": "Potential omission of the article 'a' before the idiomatic phrase 'fish out of water', which may be a spoken reduction or transcription artifact.",
+      "is_quoted_or_scripted": true,
+      "possible_transcription_error": true,
+      "is_generic_expression": false
+    }
+  ],
+  "detected_content_context": "read_speech",
+  "context_explanation": "The transcript is a prepared speech or presentation given by a career advisor.",
+  "warnings": [],
+  "error": null
+}

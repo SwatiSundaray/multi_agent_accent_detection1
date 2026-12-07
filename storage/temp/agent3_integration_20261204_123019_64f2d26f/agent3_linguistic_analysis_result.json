@@ -1,0 +1,50 @@
+{
+  "status": "no_useful_indicators",
+  "request_id": "agent3_integration_d204b9452dab4d07836f698dc47fc672",
+  "evidence": [],
+  "overall_quality": 0.0,
+  "content_context": "spontaneous",
+  "analyzed_segment_ids": [
+    "segment_1",
+    "segment_2",
+    "segment_3",
+    "segment_4",
+    "segment_5",
+    "segment_6",
+    "segment_7",
+    "segment_8",
+    "segment_9",
+    "segment_10",
+    "segment_11",
+    "segment_12",
+    "segment_13",
+    "segment_14",
+    "segment_15",
+    "segment_16",
+    "segment_17",
+    "segment_18",
+    "segment_19",
+    "segment_20",
+    "segment_21",
+    "segment_22",
+    "segment_23",
+    "segment_24",
+    "segment_25",
+    "segment_26",
+    "segment_27",
+    "segment_28",
+    "segment_29"
+  ],
+  "candidate_count": 3,
+  "verified_candidate_count": 2,
+  "rejected_candidate_count": 3,
+  "warnings": [
+    "Gemini provided word timestamps but did not expose per-word language labels. The expected language was used as the segment-language fallback.",
+    "Source verification was rate-limited and can be retried."
+  ],
+  "limitations": [
+    "No source-supported linguistic evidence passed the configured reliability and validation requirements.",
+    "Absence of linguistic evidence does not exclude any accent or English variety."
+  ],
+  "error": null
+}

@@ -1,0 +1,157 @@
+{
+  "checked_at": "2026-12-06T21:08:22.505495",
+  "system": {
+    "status": "success",
+    "details": {
+      "python_version": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+      "python_executable": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+    },
+    "error": null
+  },
+  "libraries": {
+    "numpy": {
+      "status": "success",
+      "details": {
+        "import_name": "numpy",
+        "version": "1.26.4",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\numpy\\__init__.py"
+      },
+      "error": null
+    },
+    "scipy": {
+      "status": "success",
+      "details": {
+        "import_name": "scipy",
+        "version": "1.17.1",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\scipy\\__init__.py"
+      },
+      "error": null
+    },
+    "soundfile": {
+      "status": "success",
+      "details": {
+        "import_name": "soundfile",
+        "version": "0.14.0",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\soundfile.py"
+      },
+      "error": null
+    },
+    "torch": {
+      "status": "success",
+      "details": {
+        "import_name": "torch",
+        "version": "2.10.0+cpu",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torch\\__init__.py"
+      },
+      "error": null
+    },
+    "torchaudio": {
+      "status": "success",
+      "details": {
+        "import_name": "torchaudio",
+        "version": "2.10.0+cpu",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torchaudio\\__init__.py"
+      },
+      "error": null
+    },
+    "transformers": {
+      "status": "success",
+      "details": {
+        "import_name": "transformers",
+        "version": "5.16.1",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\__init__.py"
+      },
+      "error": null
+    },
+    "huggingface_hub": {
+      "status": "success",
+      "details": {
+        "import_name": "huggingface_hub",
+        "version": "1.30.0",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\huggingface_hub\\__init__.py"
+      },
+      "error": null
+    },
+    "silero_vad": {
+      "status": "success",
+      "details": {
+        "import_name": "silero_vad",
+        "version": "6.3",
+        "module_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\silero_vad\\__init__.py"
+      },
+      "error": null
+    }
+  },
+  "runtime": {
+    "ffmpeg": {
+      "status": "success",
+      "details": {
+        "ffmpeg_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.1-full_build\\bin\\ffmpeg.EXE",
+        "ffprobe_path": "C:\\Users\\Swati.Sundaray\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.1-full_build\\bin\\ffprobe.EXE"
+      },
+      "error": null
+    },
+    "torch": {
+      "status": "success",
+      "details": {
+        "version": "2.10.0+cpu",
+        "cuda_available": false,
+        "cuda_version": null,
+        "cuda_device_count": 0,
+        "cuda_devices": [],
+        "default_device": "cpu"
+      },
+      "error": null
+    },
+    "soundfile": {
+      "status": "success",
+      "details": {
+        "version": "0.14.0",
+        "wav_read_write": true,
+        "sample_rate_hz": 16000,
+        "sample_count": 16000
+      },
+      "error": null
+    }
+  },
+  "models": {
+    "silero_vad": {
+      "status": "success",
+      "details": {
+        "model_loaded": true,
+        "inference_completed": true,
+        "silent_audio_segments": [],
+        "expected_silent_result": []
+      },
+      "error": null
+    },
+    "xlsr_config": {
+      "status": "failed",
+      "details": {
+        "model_name": "facebook/wav2vec2-xls-r-300m",
+        "traceback": "httpcore.ConnectError: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:992)\n\nThe above exception was the direct cause of the following exception:\n\nhttpx.ConnectError: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:992)\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\utils\\hub.py\", line 438, in cached_files\n    hf_hub_download(\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\huggingface_hub\\utils\\_validators.py\", line 88, in _inner_fn\n    return fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\huggingface_hub\\file_download.py\", line 1028, in hf_hub_download\n    return _hf_hub_download_to_cache_dir(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\huggingface_hub\\file_download.py\", line 1175, in _hf_hub_download_to_cache_dir\n    _raise_on_head_call_error(head_call_error, force_download, local_files_only)\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\huggingface_hub\\file_download.py\", line 1923, in _raise_on_head_call_error\n    raise LocalEntryNotFoundError(\nhuggingface_hub.errors.LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\OneDrive - Coforge Limited\\Desktop\\multi_agent_accent_detection\\services\\check_agent4_dependencies.py\", line 373, in _check_xlsr_config_access\n    config = AutoConfig.from_pretrained(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\models\\auto\\configuration_auto.py\", line 388, in from_pretrained\n    config_dict, unused_kwargs = PreTrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\configuration_utils.py\", line 747, in get_config_dict\n    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\configuration_utils.py\", line 802, in _get_config_dict\n    resolved_config_file = cached_file(\n                           ^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\utils\\hub.py\", line 294, in cached_file\n    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\utils\\hub.py\", line 521, in cached_files\n    raise OSError(\nOSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.\n"
+      },
+      "error": "OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "xlsr_full": {
+      "status": "failed",
+      "details": {
+        "model_name": "facebook/wav2vec2-xls-r-300m",
+        "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\utils\\import_utils.py\", line 2531, in __getattr__\n    module = self._get_module(self._class_to_module[name])\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\utils\\import_utils.py\", line 2765, in _get_module\n    raise e\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\utils\\import_utils.py\", line 2763, in _get_module\n    return importlib.import_module(\".\" + module_name, self.__name__)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\importlib\\__init__.py\", line 126, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1206, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1178, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1149, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 690, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 940, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\models\\wav2vec2\\modeling_wav2vec2.py\", line 34, in <module>\n    from ...modeling_layers import GradientCheckpointingLayer\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\modeling_layers.py\", line 35, in <module>\n    from .modeling_utils import LoadStateDictConfig, PreTrainedModel, _get_resolved_checkpoint_files\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\modeling_utils.py\", line 88, in <module>\n    from .loss.loss_utils import LOSS_MAPPING\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\loss\\loss_utils.py\", line 20, in <module>\n    from .loss_d_fine import DFineForObjectDetectionLoss\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\loss\\loss_d_fine.py\", line 21, in <module>\n    from .loss_for_object_detection import box_iou\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\loss\\loss_for_object_detection.py\", line 31, in <module>\n    from transformers.image_transforms import center_to_corners_format\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\image_transforms.py\", line 22, in <module>\n    from .image_utils import (\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\image_utils.py\", line 54, in <module>\n    from torchvision.io import ImageReadMode, decode_image\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torchvision\\__init__.py\", line 6, in <module>\n    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torchvision\\_meta_registrations.py\", line 163, in <module>\n    @torch._custom_ops.impl_abstract(\"torchvision::nms\")\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torch\\library.py\", line 1073, in register\n    use_lib._register_fake(\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torch\\library.py\", line 203, in _register_fake\n    handle = entry.fake_impl.register(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\torch\\_library\\fake_impl.py\", line 50, in register\n    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: operator torchvision::nms does not exist\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\OneDrive - Coforge Limited\\Desktop\\multi_agent_accent_detection\\services\\check_agent4_dependencies.py\", line 428, in _check_xlsr_full_model\n    from transformers import (\n  File \"C:\\Users\\Swati.Sundaray\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\transformers\\utils\\import_utils.py\", line 2619, in __getattr__\n    raise ModuleNotFoundError(\nModuleNotFoundError: Could not import module 'Wav2Vec2Model'. Are this object's requirements defined correctly?\n"
+      },
+      "error": "ModuleNotFoundError: Could not import module 'Wav2Vec2Model'. Are this object's requirements defined correctly?"
+    }
+  },
+  "summary": {
+    "ready_for_agent4_development": false,
+    "failed_required_libraries": [],
+    "failed_model_checks": [
+      "xlsr_config",
+      "xlsr_full"
+    ],
+    "note": "XLS-R configuration access confirms that Hugging Face is reachable. Full model access is confirmed only when xlsr_full succeeds."
+  }
+}

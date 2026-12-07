@@ -1,0 +1,111 @@
+{
+  "status": "success",
+  "model_name": "en_core_web_sm",
+  "candidates": [
+    {
+      "candidate": {
+        "candidate_id": "candidate_1",
+        "evidence_type": "grammar",
+        "observation": "Omission of indefinite article before a predicate nominal noun phrase ('fish out of water').",
+        "transcript_text": "I was fish out of water.",
+        "segment_id": "segment_24",
+        "suggested_varieties": [],
+        "explanation": "The speaker says 'I was fish out of water' without the expected indefinite article 'a', which may be a characteristic structural omission or a speech slip.",
+        "is_quoted_or_scripted": true,
+        "possible_transcription_error": true,
+        "is_generic_expression": false
+      },
+      "verified": true,
+      "structure_confirmed": true,
+      "occurrences": [
+        {
+          "segment_id": "segment_24",
+          "matched_text": "I was fish out of water.",
+          "normalized_text": "i was fish out of water",
+          "sentence_text": "I was fish out of water.",
+          "start_seconds": 265.6,
+          "end_seconds": 267.0,
+          "token_start_index": 0,
+          "token_end_index": 7,
+          "lemmas": [
+            "i",
+            "be",
+            "fish",
+            "out",
+            "of",
+            "water"
+          ],
+          "pos_tags": [
+            "PRON",
+            "AUX",
+            "NOUN",
+            "ADP",
+            "ADP",
+            "NOUN"
+          ],
+          "dependency_labels": [
+            "nsubjpass",
+            "auxpass",
+            "ROOT",
+            "prep",
+            "prep",
+            "pobj"
+          ]
+        }
+      ],
+      "independent_occurrence_count": 1,
+      "duplicate_or_replayed_occurrences": 0,
+      "verification_warnings": [],
+      "rejection_reason": null
+    },
+    {
+      "candidate": {
+        "candidate_id": "candidate_2",
+        "evidence_type": "grammar",
+        "observation": "Omission of auxiliary verb or copula in relative clause ('professionals that doing').",
+        "transcript_text": "professionals that doing",
+        "segment_id": "segment_42",
+        "suggested_varieties": [],
+        "explanation": "The phrase lacks the auxiliary verb 'are' ('professionals that are doing'), which may indicate a transcription gap or reduced spoken grammar.",
+        "is_quoted_or_scripted": true,
+        "possible_transcription_error": true,
+        "is_generic_expression": false
+      },
+      "verified": true,
+      "structure_confirmed": true,
+      "occurrences": [
+        {
+          "segment_id": "segment_42",
+          "matched_text": "professionals that doing",
+          "normalized_text": "professionals that doing",
+          "sentence_text": "You can talk to current professionals that doing exactly what you want to be doing.",
+          "start_seconds": 459.4,
+          "end_seconds": 460.5,
+          "token_start_index": 32,
+          "token_end_index": 35,
+          "lemmas": [
+            "professional",
+            "that",
+            "do"
+          ],
+          "pos_tags": [
+            "NOUN",
+            "PRON",
+            "VERB"
+          ],
+          "dependency_labels": [
+            "pobj",
+            "nsubj",
+            "relcl"
+          ]
+        }
+      ],
+      "independent_occurrence_count": 1,
+      "duplicate_or_replayed_occurrences": 0,
+      "verification_warnings": [],
+      "rejection_reason": null
+    }
+  ],
+  "warnings": [],
+  "error": null
+}
